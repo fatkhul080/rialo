@@ -1,0 +1,70 @@
+:root{
+  --bg:#0b0c0d;
+  --fg:#d7dde2;
+  --accent:#00ff55;
+  --card:#0f1115;
+  --border:#23262d;
+}
+
+*{ box-sizing: border-box; }
+
+html,body{
+  height:100%;
+  margin:0;
+  background:var(--bg);
+  color:var(--fg);
+  font-family:"IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+header{
+  max-width:1200px;
+  margin:24px auto 8px;
+  padding:0 16px;
+  display:flex; align-items:center; justify-content:space-between;
+}
+
+h1{ font-size:20px; margin:0; letter-spacing:.5px; color:#9aa4ad; }
+
+.menu{ display:flex; gap:8px; flex-wrap:wrap; }
+.menu button{
+  background:#12151b; color:var(--fg); border:1px solid var(--border);
+  padding:10px 14px; border-radius:10px; cursor:pointer;
+}
+.menu button:hover{ border-color:#2d333b; transform:translateY(-1px); }
+.menu button:active{ transform:none; }
+
+main{ max-width:1200px; margin:8px auto; padding:0 16px; }
+
+.board{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:16px;
+  overflow:auto;
+  min-height:60vh;
+}
+
+pre#banner{
+  margin:0;
+  color:var(--accent);
+  white-space:pre;         /* jaga spasi */
+  line-height:1.05;        /* rapat seperti terminal */
+  font-size:12px;          /* bisa diubah sesuai selera */
+  tab-size:2;
+}
+
+footer{
+  max-width:1200px; margin:8px auto 24px; padding:0 16px;
+  display:flex; align-items:center; justify-content:space-between;
+  color:#96a0a8;
+}
+.tools{ display:flex; gap:8px; align-items:center; }
+.tools button{
+  background:#12151b; color:var(--fg); border:1px solid var(--border);
+  padding:8px 12px; border-radius:10px; cursor:pointer;
+}
+.tools button:hover{ border-color:#2d333b; }
+input[type="color"]{ width:42px; height:32px; border:none; background:transparent; cursor:pointer; }
+@media (max-width:768px){
+  pre#banner{ font-size:10px; }
+}

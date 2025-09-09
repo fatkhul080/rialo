@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rialo ASCII Logos</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <h1>Rialo ASCII</h1>
+    <nav class="menu">
+      <button data-id="1">Logo Rialo 1</button>
+      <button data-id="2">Logo Rialo 2</button>
+      <button data-id="3">Logo Rialo 3</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="board">
+      <pre id="banner" aria-label="Rialo ASCII" tabindex="0"></pre>
+    </div>
+  </main>
+
+  <footer>
+    <div class="tools">
+      <label>Warna:
+        <input type="color" id="color" value="#00ff55" />
+      </label>
+      <button id="copy">Copy</button>
+      <button id="download">Download .txt</button>
+    </div>
+    <small>© Rialo — ASCII viewer</small>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
